@@ -13364,7 +13364,6 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 			moonblast: ["9L1"],
 			mudslap: ["9L1"],
 			payday: ["9L1"],
-			playrough: ["9L1"],
 			protect: ["9L1"],
 			psychup: ["9L1"],
 			psychic: ["9L1"],
