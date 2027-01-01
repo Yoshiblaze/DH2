@@ -20826,6 +20826,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 			baddybad: ["9L1"],
 			barrage: ["9L1"],
 			barrier: ["9L1"],
+			bellydrum: ["9L1"],
 			bide: ["9L1"],
 			bind: ["9L1"],
 			bite: ["9L1"],
