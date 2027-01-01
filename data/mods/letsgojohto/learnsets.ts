@@ -196,6 +196,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	charmander: {
 		learnset: {
+			bellydrum: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
 			beatup: ["9L1"],
@@ -273,6 +274,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	charmeleon: {
 		learnset: {
+			bellydrum: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
 			beatup: ["9L1"],
@@ -350,6 +352,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	charizard: {
 		learnset: {
+			bellydrum: ["9L1"],
 			airslash: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
@@ -2631,6 +2634,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	cleffa: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
@@ -2699,6 +2703,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	clefairy: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
@@ -2798,6 +2803,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	clefable: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
@@ -5311,6 +5317,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	poliwag: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -5368,6 +5375,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	poliwhirl: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -5440,6 +5448,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	poliwrath: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			batonpass: ["9L1"],
@@ -6863,6 +6872,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowpoke: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -6939,6 +6949,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowbro: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -7031,6 +7042,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowking: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -7126,6 +7138,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowpokegalar: {
 		learnset: {
+			bellydrum: ["9L1"],
 			acid: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
@@ -7184,6 +7197,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowbrogalar: {
 		learnset: {
+			bellydrum: ["9L1"],
 			acid: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
@@ -7260,6 +7274,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	slowkinggalar: {
 		learnset: {
+			bellydrum: ["9L1"],
 			acid: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
@@ -8613,6 +8628,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	drowzee: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			barrier: ["9L1"],
 			bide: ["9L1"],
@@ -8689,6 +8705,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	hypno: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			barrier: ["9L1"],
 			batonpass: ["9L1"],
@@ -9265,6 +9282,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	cubone: {
 		learnset: {
+			bellydrum: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -9337,6 +9355,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	marowak: {
 		learnset: {
+			bellydrum: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -9412,6 +9431,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	marowakalola: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			blizzard: ["9L1"],
 			bodyslam: ["9L1"],
@@ -9740,6 +9760,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	lickitung: {
 		learnset: {
+			bellydrum: ["9L1"],
 			acid: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
@@ -9826,6 +9847,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	lickilicky: {
 		learnset: {
+			bellydrum: ["9L1"],
 			acid: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
@@ -12029,6 +12051,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	magby: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			barrier: ["9L1"],
 			bodyslam: ["9L1"],
@@ -12093,6 +12116,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	magmar: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			barrier: ["9L1"],
 			bide: ["9L1"],
@@ -12168,6 +12192,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	magmortar: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			barrier: ["9L1"],
 			bide: ["9L1"],
@@ -13910,6 +13935,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	munchlax: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bite: ["9L1"],
@@ -13982,6 +14008,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	snorlax: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
@@ -16762,6 +16789,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	azurill: {
 		learnset: {
+			bellydrum: ["9L1"],
 			aquajet: ["9L1"],
 			attract: ["9L1"],
 			blizzard: ["9L1"],
@@ -16814,6 +16842,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	marill: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			aquajet: ["9L1"],
 			attract: ["9L1"],
@@ -16885,6 +16914,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	azumarill: {
 		learnset: {
+			bellydrum: ["9L1"],
 			amnesia: ["9L1"],
 			aquajet: ["9L1"],
 			attract: ["9L1"],
@@ -19371,6 +19401,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	teddiursa: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
 			brickbreak: ["9L1"],
@@ -19445,6 +19476,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	ursaring: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
 			brickbreak: ["9L1"],
@@ -19521,6 +19553,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	ursaluna: {
 		learnset: {
+			bellydrum: ["9L1"],
 			attract: ["9L1"],
 			bodyslam: ["9L1"],
 			brickbreak: ["9L1"],
