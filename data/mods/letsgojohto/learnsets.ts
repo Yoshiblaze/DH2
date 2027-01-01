@@ -1489,6 +1489,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	pichustarter: {
 		learnset: {
+			spikyspark: ["9L1"],
 			attract: ["9L1"],
 			bide: ["9L1"],
 			bodyslam: ["9L1"],
@@ -16231,6 +16232,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 	},
 	togepistarter: {
 		learnset: {
+			hopefulhelping: ["9L1"],
 			ancientpower: ["9L1"],
 			attract: ["9L1"],
 			batonpass: ["9L1"],
