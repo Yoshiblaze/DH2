@@ -36,6 +36,128 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 		eggGroups: ["Undiscovered"],
 	},
 
+	// All Megas need to have no ability
+	venusaurmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	charizardmegax: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	charizardmegay: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	blastoisemega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	beedrillmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	pidgeotmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	raichumegax: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	raichumegay: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	clefablemega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	alakazammega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	victreebelmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	slowbromega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	gengarmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	kangaskhanmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	starmiemega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	pinsirmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	gyaradosmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	aerodactylmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	dragonitemega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	mewtwomegax: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	mewtwomegay: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	meganiummega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	feraligatrmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	ampharosmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	steelixmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	scizormega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	heracrossmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	skarmorymega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	houndoommega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+	tyranitarmega: {
+		inherit: true,
+		abilities: {0: "No Ability"},
+	},
+
   // random stuff from champions
 	meowstic: {
 		num: 678,
