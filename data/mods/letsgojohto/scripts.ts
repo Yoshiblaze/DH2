@@ -2,6 +2,12 @@ import { toID } from '../../../sim/dex';
 
 export const Scripts: ModdedBattleScriptsData = {
 	gen: 9,
+	teambuilderConfig: {
+		// for micrometas to only show custom tiers
+		// excludeStandardTiers: true,
+		// only to specify the order of custom tiers
+		customTiers: ['OU LGJ', 'NFE LGJ', 'LC LGJ', 'Uber LGJ'],
+	},
 	init() {
 		for (const i in this.data.Moves) {
 			if (this.data.Moves[i].pp > 20) {
