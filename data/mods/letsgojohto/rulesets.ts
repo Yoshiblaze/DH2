@@ -70,4 +70,13 @@ export const Rulesets: import('../../../sim/dex-formats').ModdedFormatDataTable 
 		],
 		// implemented in the champions natdex draft format
 	},
+	evasionitemsclause: {
+		effectType: 'ValidatorRule',
+		name: 'Evasion Items Clause',
+		desc: "Bans items that lower the accuracy of moves used against the user",
+		banlist: ['Bright Powder'],
+		onBegin() {
+			this.add('rule', 'Evasion Items Clause: Evasion items are banned');
+		},
+	},
 };
