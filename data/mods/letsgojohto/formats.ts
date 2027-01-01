@@ -5,7 +5,7 @@ export const Formats: FormatData[] = [
 		name: "[Gen 9] Let's Johto OU",
 		mod: 'letsgojohto',
 		searchShow: false,
-		ruleset: ['Standard NatDex', 'Data Mod', 'Mega Data Mod', 'Species Clause', 'Sleep Moves Clause', 'Evasion Clause', 'OHKO Clause'],
+		ruleset: ['Standard NatDex', 'Data Mod', 'Mega Data Mod', 'Species Clause', 'Sleep Moves Clause', 'Evasion Clause', 'OHKO Clause', 'Adjust Level = 50'],
 		banlist: [
 			'Arena Trap', 'Shadow Tag', 'Moody', 'King\'s Rock', 'Quick Claw', 'Razor Fang',
 			'Shed Tail', 'Baton Pass', 'Alakazite', 'Gengarite'
