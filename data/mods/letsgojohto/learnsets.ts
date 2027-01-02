@@ -1739,6 +1739,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 			doubleslap: ["9L1"],
 			doubleteam: ["9L1"],
 			doubleedge: ["9L1"],
+			drainpunch: ["9L1"],
 			encore: ["9L1"],
 			endure: ["9L1"],
 			facade: ["9L1"],
